@@ -1,27 +1,42 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/prysai-wordmark-white.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/prysai-wordmark-black.svg" />
-  <img src="assets/prysai-wordmark-black.svg" alt="Prysai" width="196" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lab-cover-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/lab-cover-light.svg" />
+  <img src="assets/lab-cover-light.svg" alt="Prysai Lab — Image models and applied AI" width="100%" />
 </picture>
 
-**Independent studio for image models and applied AI**
+Prysai Lab develops image models, builds software for working with AI, and publishes the methods behind its releases.
 
-We develop image models, build software for working with AI, and publish the methods behind that work.
+### Model releases
 
-## REED model releases
+<table width="100%">
+  <tr>
+    <td width="100%" valign="top">
+      <sub>PUBLIC MODEL CATALOG</sub><br />
+      <strong><a href="https://prysai.com/models/">REED model releases</a></strong><br />
+      Public checkpoints, release notes, Civitai downloads, and SeaArt access.
+    </td>
+  </tr>
+</table>
 
-Start with the **[REED model catalog](https://prysai.com/models/)** for public checkpoints, release notes, Civitai downloads, and SeaArt access.
+### Software and learning
 
-## Software and learning
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <sub>IN ACTIVE DEVELOPMENT</sub><br />
+      <strong><a href="https://docs.prysai.com/piko/">Piko</a></strong><br />
+      A personal AI assistant for Apple devices, the web, and browser extensions, with editable memory and user approval for actions.
+    </td>
+    <td width="50%" valign="top">
+      <sub>PUBLIC CANDIDATE</sub><br />
+      <strong><a href="https://docs.prysai.com/llm-playbook/">Prysai LLM Playbook</a></strong><br />
+      A curriculum for writing clear requests and checking model output.<br />
+      <a href="https://github.com/Prysai/Prysai-LLM-Playbook">Source and exercises</a>
+    </td>
+  </tr>
+</table>
 
-<dl>
-  <dt><a href="https://docs.prysai.com/piko/">Piko</a></dt>
-  <dd>A personal AI assistant for Apple devices, the web, and browser extensions, with editable memory and user approval for actions. In active development.</dd>
-  <dt><a href="https://docs.prysai.com/llm-playbook/">Prysai LLM Playbook</a></dt>
-  <dd>An open curriculum for making clear requests and checking model output. The <a href="https://github.com/Prysai/Prysai-LLM-Playbook">source and exercises</a> are public; the curriculum is still a candidate.</dd>
-</dl>
-
-## Research and methods
+### Research and methods
 
 Read the [model workflow notes](https://prysai.com/model-workflows/) or the [PESA technical report](https://piko.prysai.com/research/pesa) on cross-device personal AI agents.
 
