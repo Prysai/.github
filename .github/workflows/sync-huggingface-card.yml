@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "profile/README.md"
+      - "publishing/huggingface-card.md"
       - ".github/workflows/sync-huggingface-card.yml"
   workflow_dispatch:
 
@@ -37,7 +37,7 @@ jobs:
             printf '%s\n' 'pinned: false'
             printf '%s\n' '---'
             printf '\n'
-            cat profile/README.md
+            cat publishing/huggingface-card.md
           } > _huggingface-card/README.md
 
       - name: Require Hugging Face publication configuration
