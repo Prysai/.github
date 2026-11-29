@@ -23,9 +23,9 @@ Prysai Lab develops image models, builds software for working with AI, and publi
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <sub>IN ACTIVE DEVELOPMENT</sub><br />
+      <sub>ACTIVE DEVELOPMENT</sub><br />
       <strong><a href="https://docs.prysai.com/piko/">Piko</a></strong><br />
-      A personal AI assistant for Apple devices, the web, and browser extensions, with editable memory and user approval for actions.
+      A personal AI assistant with editable memory and approval before actions.
     </td>
     <td width="50%" valign="top">
       <sub>PUBLIC CANDIDATE</sub><br />
