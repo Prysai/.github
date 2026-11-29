@@ -4,21 +4,43 @@
   <img src="assets/prysai-wordmark-black.svg" alt="Prysai" width="196" />
 </picture>
 
-### Image model research and applied AI
+**Independent studio for image models and applied AI**
 
-Prysai Lab is an independent AI and IT studio. We develop and publish image models, build software for working with AI, and document how we evaluate and release that work.
+We develop image models, build software for working with AI, and publish the methods behind that work.
 
-**[Explore REED model releases](https://prysai.com/models/)**\
-Public checkpoints, release notes, Civitai downloads, and SeaArt access.
+## REED model releases
 
-### Public projects
+Start with the **[REED model catalog](https://prysai.com/models/)** for public checkpoints, release notes, Civitai downloads, and SeaArt access.
 
-**[Piko](https://docs.prysai.com/piko/)** — a personal AI assistant for Apple devices, the web, and browser extensions, with editable memory and user approval for actions. In active development.
+## Software and learning
 
-**[Prysai LLM Playbook](https://docs.prysai.com/llm-playbook/)** — a candidate curriculum on making clear requests and checking model output. [Source and exercises](https://github.com/Prysai/Prysai-LLM-Playbook).
+<dl>
+  <dt><a href="https://docs.prysai.com/piko/">Piko</a></dt>
+  <dd>A personal AI assistant for Apple devices, the web, and browser extensions, with editable memory and user approval for actions. In active development.</dd>
+  <dt><a href="https://docs.prysai.com/llm-playbook/">Prysai LLM Playbook</a></dt>
+  <dd>An open curriculum for making clear requests and checking model output. The <a href="https://github.com/Prysai/Prysai-LLM-Playbook">source and exercises</a> are public; the curriculum is still a candidate.</dd>
+</dl>
 
-### Research and methods
+## Research and methods
 
-Our [model workflow notes](https://prysai.com/model-workflows/) describe training, evaluation, and release checks. The [PESA technical report](https://piko.prysai.com/research/pesa) covers cross-device personal AI agents.
+Read the [model workflow notes](https://prysai.com/model-workflows/) or the [PESA technical report](https://piko.prysai.com/research/pesa) on cross-device personal AI agents.
+
+<details>
+<summary>See the model release workflow</summary>
+
+The studio documents data preparation, training and evaluation, prompt behavior checks, and release packaging and versioning. This diagram summarizes the [workflow notes](https://prysai.com/model-workflows/); it is not a release checklist or a test result.
+
+```mermaid
+---
+config:
+  theme: neutral
+---
+flowchart TB
+    A[Prepare data] --> B[Train and evaluate]
+    B --> C[Check prompt behavior]
+    C --> D[Package and version the release]
+```
+
+</details>
 
 [All research notes](https://prysai.com/research/) / [Prysai Lab website](https://prysai.com/)
