@@ -1,21 +1,19 @@
-![Prysai Lab — Build what can be checked.](assets/lab-banner.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lab-banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/lab-banner-light.svg" />
+  <img src="assets/lab-banner-light.svg" alt="Build what can be checked" width="100%" />
+</picture>
 
-**Prysai Lab** is an independent AI systems studio. We publish practical guides, model workflows, and technical notes so readers can see how the work was done and what still needs checking.
+Prysai Lab is an independent AI systems studio. We publish guides, model workflows, and technical notes that show how the work was done and what still needs checking.
 
-## Start with the Prysai LLM Playbook
+### Prysai LLM Playbook
 
-The [Prysai LLM Playbook](https://github.com/Prysai/Prysai-LLM-Playbook) is our open curriculum for working with language models. Start with a small task: write a clear request, inspect the answer, and record what you checked before using it. You don’t need to install a tool or share a private file to begin.
+Start with one small task: write a request, inspect the answer, and record what you checked. You don’t need to install a tool or share a private file.
 
-- **Read:** [Open the guided documentation](https://docs.prysai.com/llm-playbook/) and start with the LLM foundation route.
-- **Practice:** [Try the five-minute exercise](https://github.com/Prysai/Prysai-LLM-Playbook#five-minute-llm-prompt-practice-no-setup), or [open the companion Space](https://huggingface.co/spaces/Prysai/Prysai-LLM-Playbook).
-- **Inspect:** [Browse the source](https://github.com/Prysai/Prysai-LLM-Playbook) for chapters, labs, Skills, and checks, or [read the contribution guide](https://github.com/Prysai/Prysai-LLM-Playbook/blob/main/CONTRIBUTING.md) to suggest a change.
+**[Start reading](https://docs.prysai.com/llm-playbook/)** or **[try the five-minute exercise](https://github.com/Prysai/Prysai-LLM-Playbook#five-minute-llm-prompt-practice-no-setup)**. To go deeper, [browse the source](https://github.com/Prysai/Prysai-LLM-Playbook) or [open the companion Space](https://huggingface.co/spaces/Prysai/Prysai-LLM-Playbook).
 
-> **Project status:** Public candidate with eight language entry points. The curriculum and its checks are available to inspect; translation review and learner validation are still in progress.
+The Playbook is a public candidate with eight language entry points. Translation review and learner validation are still in progress.
 
-## More from the lab
+### More from the lab
 
-- [Model workflows](https://prysai.com/model-workflows/) — notes on training, fine-tuning, and release practices.
-- [Research](https://prysai.com/research/) — technical write-ups and their evidence limits.
-- [Hugging Face](https://huggingface.co/Prysai) — models and Spaces.
-
-[Prysai website](https://prysai.com/) · [Explore the lab’s capabilities](https://prysai.com/capabilities/)
+[Model workflows](https://prysai.com/model-workflows/) cover training and fine-tuning. Our [research notes](https://prysai.com/research/) document what was checked. Models and Spaces are on [Hugging Face](https://huggingface.co/Prysai).
