@@ -1,19 +1,25 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lab-banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/lab-banner-light.svg" />
-  <img src="assets/lab-banner-light.svg" alt="Build what can be checked" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/prysai-wordmark-white.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/prysai-wordmark-black.svg" />
+  <img src="assets/prysai-wordmark-black.svg" alt="Prysai" width="180" />
 </picture>
 
-Prysai Lab is an independent AI systems studio. We publish guides, model workflows, and technical notes that show how the work was done and what still needs checking.
+### Independent AI and IT studio
 
-### Prysai LLM Playbook
+Prysai Lab researches and releases image models, builds tools around that work, and publishes the methods and release notes behind it.
 
-Start with one small task: write a request, inspect the answer, and record what you checked. You don’t need to install a tool or share a private file.
+### Image models
 
-**[Start reading](https://docs.prysai.com/llm-playbook/)** or **[try the five-minute exercise](https://github.com/Prysai/Prysai-LLM-Playbook#five-minute-llm-prompt-practice-no-setup)**. To go deeper, [browse the source](https://github.com/Prysai/Prysai-LLM-Playbook) or [open the companion Space](https://huggingface.co/spaces/Prysai/Prysai-LLM-Playbook).
+The [REED model catalog](https://prysai.com/models/) brings together public checkpoints, release notes, and links to Civitai downloads and SeaArt hosted generation. Our [model workflow notes](https://prysai.com/model-workflows/) cover training, evaluation, and release checks.
 
-The Playbook is a public candidate with eight language entry points. Translation review and learner validation are still in progress.
+### Public projects
 
-### More from the lab
+**[Piko](https://docs.prysai.com/piko/)** is a personal AI assistant for Apple devices, the web, and browser extensions. It combines editable memory with workflows that require user approval. Piko is in active development.
 
-[Model workflows](https://prysai.com/model-workflows/) cover training and fine-tuning. Our [research notes](https://prysai.com/research/) document what was checked. Models and Spaces are on [Hugging Face](https://huggingface.co/Prysai).
+**[Prysai LLM Playbook](https://docs.prysai.com/llm-playbook/)** is a practical guide to making a bounded request, checking the answer, and applying the method to another task. The [source and exercises](https://github.com/Prysai/Prysai-LLM-Playbook) are public; the curriculum is still a candidate.
+
+### Research
+
+Our [research notes](https://prysai.com/research/) document image-model workflows and publishing methods. The [PESA technical report](https://piko.prysai.com/research/pesa) describes Piko’s research direction for personal AI agents that work across devices.
+
+[Visit the Prysai Lab website](https://prysai.com/)
